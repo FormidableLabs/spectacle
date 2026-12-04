@@ -13,7 +13,7 @@ async function createConfig() {
   const config = {
     title,
     tagline,
-    url: 'https://commerce.nearform.com/',
+    url: 'https://nearform.com/',
     baseUrl:
       process.env.VERCEL_ENV === 'preview' ? '/' : '/open-source/spectacle',
     onBrokenLinks: 'throw',
@@ -98,7 +98,7 @@ async function createConfig() {
               label: 'GitHub Repository'
             },
             {
-              href: 'https://commerce.nearform.com',
+              href: 'https://nearform.com',
               className: 'header-nearform-link',
               'aria-label': 'Nearform Commerce Website',
               position: 'right',
@@ -110,7 +110,7 @@ async function createConfig() {
           logo: {
             alt: 'Nearform logo',
             src: 'img/nearform-logo-white.svg',
-            href: 'https://commerce.nearform.com',
+            href: 'https://nearform.com',
             width: 100,
             height: 100
           },
@@ -136,7 +136,7 @@ async function createConfig() {
           },
           {
             property: 'og:url',
-            content: 'https://commerce.nearform.com/open-source/spectacle/'
+            content: 'https://nearform.com/open-source/spectacle/'
           },
           {
             property: 'og:title',
@@ -149,7 +149,7 @@ async function createConfig() {
           {
             property: 'og:image',
             content:
-              'https://commerce.nearform.com/open-source/spectacle/open-graph.png'
+              'https://nearform.com/open-source/spectacle/open-graph.png'
           },
           {
             property: 'twitter:card',
@@ -166,7 +166,7 @@ async function createConfig() {
           {
             property: 'twitter:image',
             content:
-              'https://commerce.nearform.com/open-source/spectacle/open-graph.png'
+              'https://nearform.com/open-source/spectacle/open-graph.png'
           }
         ]
       })
